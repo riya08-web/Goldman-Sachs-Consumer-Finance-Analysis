@@ -1,0 +1,66 @@
+   AI ANALYSIS PROMPT
+
+You are a loan risk analyst.
+
+Analyse the high-risk loan summary above.
+Identify:
+1. States with the highest amount at risk.
+2. Grades with the highest risk.
+3. Loan statuses that need immediate attention.
+4. Three practical recommendations for loan officers.
+
+Use simple language and base your findings only on the supplied data.
+Do not invent numbers.
+
+I've received your `risk_summary.txt` contents. Great! I've calculated the totals from your summary so we can prepare the **Task B AI analysis response**.
+
+** AI Analysis Response**
+
+You can copy the following into your project report or notebook.
+
+### **1. States with the highest amount at risk**
+
+The states with the highest total funded amount in the high-risk watchlist are:
+
+| State           | High-risk loans | Amount at risk |
+| --------------- | --------------- | -------------- |
+| California (CA) | 314             | $6,543,825     |
+| Texas (TX)      | 241             | $5,602,425     |
+| New York (NY)   | 249             | $5,240,225     |
+| Florida (FL)    | 239             | $4,998,875     |
+
+California has the highest amount at risk, followed by Texas, New York and Florida.
+
+### **2. Grades with the highest risk**
+
+| Grade | High-risk loans | Amount at risk |
+| ----- | --------------- | -------------- |
+| E     | 1,902           | $39,903,050    |
+| F     | 715             | $16,441,875    |
+| G     | 263             | $6,241,900     |
+
+Grade E has the largest number of loans and the highest total amount in the watchlist. Grades F and G also need attention.
+
+### **3. Loan statuses needing attention**
+
+- **Late (31–120 days):** 111 loans. These need immediate follow-up.
+- **In Grace Period:** 45 loans. These borrowers should be monitored.
+- **Late (16–30 days):** 16 loans. Early reminders may help prevent further delays.
+- **Charged Off and Default:** These should be reviewed separately as already problematic loan outcomes.
+
+### **4. Three practical recommendations**
+
+1. Loan officers should prioritise borrowers who are 31–120 days late and contact them to discuss repayment.
+2. Extra monitoring should be given to Grade E, F and G borrowers, especially in states with higher amounts in the watchlist.
+3. Regular reports should be prepared to track high-risk loans, payment delays and outstanding funded amounts.
+
+### **Overall observation**
+
+The Python automation identified **2,880 high-risk loans**, representing a total funded amount of **$62,586,825** in the watchlist. California had the highest amount, and Grade E represented the largest group.
+
+These figures describe the selected high-risk watchlist, not the default rate or loss amount.&#x20;
+
+
+
+
+

@@ -1,0 +1,457 @@
+HIGH-RISK LOAN SUMMARY
+
+state grade        loan_status  total_loans  amount_at_risk
+   AK     E            Current            3         78500.0
+   AK     E         Fully Paid            1         27275.0
+   AK     F        Charged Off            1         35000.0
+   AK     F            Current            1         30000.0
+   AK     F         Fully Paid            1         28500.0
+   AL     E        Charged Off            4         67875.0
+   AL     E            Current           21        436600.0
+   AL     E         Fully Paid            5        107000.0
+   AL     E  Late (16-30 days)            1         31200.0
+   AL     E Late (31-120 days)            2         42775.0
+   AL     F        Charged Off            7        192775.0
+   AL     F            Current            6        122000.0
+   AL     F         Fully Paid            2         41025.0
+   AL     F Late (31-120 days)            1         17575.0
+   AL     G            Current            1          9000.0
+   AR     E        Charged Off            1         35000.0
+   AR     E            Current            9        162625.0
+   AR     E         Fully Paid            1         15000.0
+   AR     E Late (31-120 days)            1         35000.0
+   AR     F        Charged Off            2         42975.0
+   AR     F            Current            2         41250.0
+   AR     F Late (31-120 days)            1         28000.0
+   AR     G            Current            3         80000.0
+   AR     G         Fully Paid            1         29275.0
+   AZ     E        Charged Off            2         58200.0
+   AZ     E            Current           25        491600.0
+   AZ     E         Fully Paid           12        279900.0
+   AZ     E Late (31-120 days)            3         85150.0
+   AZ     F        Charged Off            3         53425.0
+   AZ     F            Current            8        223825.0
+   AZ     F            Default            1         20875.0
+   AZ     F         Fully Paid            1         10200.0
+   AZ     F    In Grace Period            1         12000.0
+   AZ     F Late (31-120 days)            1         21000.0
+   AZ     G        Charged Off            6        132225.0
+   AZ     G            Current            3         52125.0
+   AZ     G         Fully Paid            4         94200.0
+   CA     E        Charged Off           38        675675.0
+   CA     E            Current          108       2104425.0
+   CA     E         Fully Paid           54       1195075.0
+   CA     E    In Grace Period            4         89025.0
+   CA     E  Late (16-30 days)            1         32000.0
+   CA     E Late (31-120 days)           10        173625.0
+   CA     F        Charged Off           16        370950.0
+   CA     F            Current           34        756925.0
+   CA     F         Fully Paid           23        530975.0
+   CA     F Late (31-120 days)            5        120175.0
+   CA     G        Charged Off            5        129450.0
+   CA     G            Current            8        179450.0
+   CA     G         Fully Paid            7        171375.0
+   CA     G Late (31-120 days)            1         14700.0
+   CO     E        Charged Off            4         74900.0
+   CO     E            Current           20        451675.0
+   CO     E         Fully Paid           11        235750.0
+   CO     E    In Grace Period            2         31000.0
+   CO     E Late (31-120 days)            4        122600.0
+   CO     F        Charged Off            1         30600.0
+   CO     F            Current            6        148250.0
+   CO     F         Fully Paid            4         52625.0
+   CO     G        Charged Off            2         34000.0
+   CO     G         Fully Paid            3         50900.0
+   CT     E        Charged Off            6        161150.0
+   CT     E            Current           18        407250.0
+   CT     E         Fully Paid            8        173900.0
+   CT     E    In Grace Period            1          8000.0
+   CT     E Late (31-120 days)            1         30000.0
+   CT     F        Charged Off            1         25600.0
+   CT     F            Current            3         75125.0
+   CT     F         Fully Paid            3         39700.0
+   CT     F Late (31-120 days)            1         25075.0
+   CT     G        Charged Off            1         32000.0
+   CT     G Late (31-120 days)            1         27600.0
+   DC     E            Current            1         35000.0
+   DC     E         Fully Paid            2         63000.0
+   DE     E        Charged Off            1         28000.0
+   DE     E            Current            1         25000.0
+   DE     E         Fully Paid            3         97075.0
+   DE     G            Current            1         27300.0
+   FL     E        Charged Off           29        488125.0
+   FL     E            Current           87       1831700.0
+   FL     E            Default            1         13925.0
+   FL     E         Fully Paid           37        761825.0
+   FL     E    In Grace Period            1         20000.0
+   FL     E  Late (16-30 days)            2         32500.0
+   FL     E Late (31-120 days)            7         92650.0
+   FL     F        Charged Off           15        413275.0
+   FL     F            Current           25        466550.0
+   FL     F         Fully Paid           13        310575.0
+   FL     F    In Grace Period            1         29000.0
+   FL     F Late (31-120 days)            4         64100.0
+   FL     G        Charged Off            5        155975.0
+   FL     G            Current            7        194475.0
+   FL     G         Fully Paid            5        124200.0
+   GA     E        Charged Off            7        120475.0
+   GA     E            Current           35        816950.0
+   GA     E         Fully Paid           17        315775.0
+   GA     E    In Grace Period            1         26000.0
+   GA     E  Late (16-30 days)            1         10800.0
+   GA     E Late (31-120 days)            1         15000.0
+   GA     F        Charged Off            5        124350.0
+   GA     F            Current           13        310550.0
+   GA     F         Fully Paid            9        203850.0
+   GA     F    In Grace Period            1         35000.0
+   GA     G        Charged Off            5        138500.0
+   GA     G            Current            4        106725.0
+   GA     G         Fully Paid            1         20700.0
+   GA     G Late (31-120 days)            1         23700.0
+   HI     E        Charged Off            2         36100.0
+   HI     E            Current            4         83800.0
+   HI     E         Fully Paid            2         26950.0
+   HI     F        Charged Off            1         18825.0
+   HI     F            Current            3         64950.0
+   HI     F         Fully Paid            2         67750.0
+   HI     F    In Grace Period            1         35000.0
+   HI     G        Charged Off            2         36400.0
+   HI     G            Current            3         68500.0
+   HI     G Late (31-120 days)            1         11000.0
+   ID     E            Current            1         10000.0
+   ID     E         Fully Paid            1         11200.0
+   ID     E Late (31-120 days)            1         30000.0
+   ID     F            Current            2         27100.0
+   ID     F         Fully Paid            2         46375.0
+   IL     E        Charged Off            8        167275.0
+   IL     E            Current           46       1034000.0
+   IL     E         Fully Paid           19        366000.0
+   IL     E    In Grace Period            2         30400.0
+   IL     E Late (31-120 days)            5         90650.0
+   IL     F        Charged Off            8        215400.0
+   IL     F            Current           12        284425.0
+   IL     F         Fully Paid            2         52800.0
+   IL     F Late (31-120 days)            1         10800.0
+   IL     G        Charged Off            1         16000.0
+   IL     G            Current            2         70000.0
+   IL     G         Fully Paid            1         35000.0
+   IN     E        Charged Off            3         92025.0
+   IN     E            Current           22        517650.0
+   IN     E         Fully Paid           13        240350.0
+   IN     E    In Grace Period            1         35000.0
+   IN     F        Charged Off            3         85575.0
+   IN     F            Current            5        128425.0
+   IN     F         Fully Paid            4         62950.0
+   IN     G        Charged Off            1         35000.0
+   KS     E        Charged Off            5         72200.0
+   KS     E            Current           17        378575.0
+   KS     E         Fully Paid            6         68200.0
+   KS     E Late (31-120 days)            1          9850.0
+   KS     F        Charged Off            1         17200.0
+   KS     F            Current            2         51000.0
+   KS     F         Fully Paid            2         49300.0
+   KS     G            Current            1         20000.0
+   KY     E        Charged Off            2         30050.0
+   KY     E            Current           10        219650.0
+   KY     E         Fully Paid            5         96450.0
+   KY     E Late (31-120 days)            2         44725.0
+   KY     F            Current            4         62850.0
+   KY     F         Fully Paid            1         25000.0
+   KY     G         Fully Paid            1         29250.0
+   LA     E        Charged Off            5         99550.0
+   LA     E            Current            7        178750.0
+   LA     E         Fully Paid            5         89025.0
+   LA     E    In Grace Period            1         30000.0
+   LA     E  Late (16-30 days)            1         15000.0
+   LA     F        Charged Off            4         92075.0
+   LA     F            Current            4         86250.0
+   LA     F         Fully Paid            2         40000.0
+   LA     G        Charged Off            2         32225.0
+   LA     G            Current            2         41225.0
+   LA     G Late (31-120 days)            2         54750.0
+   MA     E        Charged Off            5        126525.0
+   MA     E            Current           23        522300.0
+   MA     E         Fully Paid            6        138900.0
+   MA     E    In Grace Period            1         21225.0
+   MA     E Late (31-120 days)            1          6400.0
+   MA     F        Charged Off            5        133200.0
+   MA     F            Current            7        137675.0
+   MA     F         Fully Paid            4         80700.0
+   MA     G        Charged Off            1         13650.0
+   MA     G            Current            3         71400.0
+   MA     G         Fully Paid            1         24000.0
+   MD     E        Charged Off            9        164675.0
+   MD     E            Current           27        602750.0
+   MD     E         Fully Paid            8        160575.0
+   MD     E    In Grace Period            1         30000.0
+   MD     E  Late (16-30 days)            1         35000.0
+   MD     E Late (31-120 days)            1         22500.0
+   MD     F        Charged Off            4        120225.0
+   MD     F            Current            3         62275.0
+   MD     F         Fully Paid            3         81000.0
+   MD     G        Charged Off            1         12000.0
+   MD     G            Current            3         76200.0
+   MD     G         Fully Paid            1         10000.0
+   ME     E            Current            5        104100.0
+   ME     F            Current            1         12875.0
+   ME     F Late (31-120 days)            1         16275.0
+   ME     G            Current            1         26650.0
+   MI     E        Charged Off           11        245300.0
+   MI     E            Current           25        574275.0
+   MI     E         Fully Paid           14        271275.0
+   MI     E    In Grace Period            2         49400.0
+   MI     E Late (31-120 days)            2         52000.0
+   MI     F        Charged Off            5         95450.0
+   MI     F            Current            6        115850.0
+   MI     F         Fully Paid            2         37425.0
+   MI     G        Charged Off            3         70450.0
+   MI     G            Current            2         30425.0
+   MI     G         Fully Paid            1         22000.0
+   MN     E        Charged Off            5        111750.0
+   MN     E            Current           14        359125.0
+   MN     E         Fully Paid           10        189900.0
+   MN     E    In Grace Period            1         29700.0
+   MN     F        Charged Off            5         94600.0
+   MN     F            Current            4         85025.0
+   MN     F         Fully Paid            3         78800.0
+   MN     G        Charged Off            1         23850.0
+   MN     G            Current            1         19075.0
+   MN     G         Fully Paid            2         53000.0
+   MO     E        Charged Off            5         98750.0
+   MO     E            Current           16        230575.0
+   MO     E         Fully Paid            8        183875.0
+   MO     E    In Grace Period            1         40000.0
+   MO     F        Charged Off            3         47375.0
+   MO     F            Current            6        127175.0
+   MO     F         Fully Paid            2         37550.0
+   MO     G        Charged Off            1         35000.0
+   MO     G         Fully Paid            1         15375.0
+   MS     E        Charged Off            2         25250.0
+   MS     E            Current            3         50600.0
+   MS     E         Fully Paid            2         25825.0
+   MS     F        Charged Off            2         47900.0
+   MS     F            Current            5         97575.0
+   MS     G        Charged Off            1         27300.0
+   MS     G            Current            2         42600.0
+   MS     G Late (31-120 days)            1         27300.0
+   MT     E            Current            3         86350.0
+   MT     E         Fully Paid            1         30000.0
+   MT     F        Charged Off            1         30225.0
+   MT     F            Current            2         35950.0
+   MT     F Late (31-120 days)            1         36000.0
+   NC     E        Charged Off           10        210400.0
+   NC     E            Current           31        542500.0
+   NC     E         Fully Paid           13        257075.0
+   NC     E Late (31-120 days)            1         10800.0
+   NC     F        Charged Off            6        139675.0
+   NC     F            Current            6        162850.0
+   NC     F         Fully Paid            5        138225.0
+   NC     F    In Grace Period            1         12750.0
+   NC     G        Charged Off            3         68225.0
+   NC     G            Current            4         94175.0
+   NC     G         Fully Paid            4        114650.0
+   NC     G Late (31-120 days)            1         31725.0
+   ND     E            Current            8        164375.0
+   ND     E Late (31-120 days)            1         18000.0
+   ND     F            Current            1         32000.0
+   ND     F         Fully Paid            2         34200.0
+   NE     E        Charged Off            1         25000.0
+   NE     E            Current            4        105175.0
+   NE     E         Fully Paid            1         12950.0
+   NE     F        Charged Off            1         30600.0
+   NE     F            Current            1         30000.0
+   NE     F         Fully Paid            1         22200.0
+   NE     G            Current            1          6000.0
+   NH     E            Current            1          5475.0
+   NH     E         Fully Paid            1         27500.0
+   NH     F         Fully Paid            2         56800.0
+   NH     F Late (31-120 days)            1         12000.0
+   NJ     E        Charged Off           13        284975.0
+   NJ     E            Current           29        610300.0
+   NJ     E         Fully Paid           18        419800.0
+   NJ     E    In Grace Period            2         62025.0
+   NJ     E Late (31-120 days)            1         34450.0
+   NJ     F        Charged Off            9        243025.0
+   NJ     F            Current           10        256175.0
+   NJ     F         Fully Paid            4        116850.0
+   NJ     F Late (31-120 days)            1         18000.0
+   NJ     G            Current            6        166125.0
+   NJ     G         Fully Paid            2         64400.0
+   NM     E        Charged Off            1          7250.0
+   NM     E            Current            6        162425.0
+   NM     E         Fully Paid            3         27500.0
+   NM     E    In Grace Period            1         24000.0
+   NM     F        Charged Off            2         41075.0
+   NM     F            Current            2         69625.0
+   NM     F    In Grace Period            1         21150.0
+   NM     G            Current            1         25000.0
+   NM     G         Fully Paid            1         24250.0
+   NV     E        Charged Off            5         85800.0
+   NV     E            Current           18        402300.0
+   NV     E         Fully Paid            9        234825.0
+   NV     E  Late (16-30 days)            1         18000.0
+   NV     F        Charged Off            2         35400.0
+   NV     F            Current            7        138350.0
+   NV     F         Fully Paid            3         55750.0
+   NV     F    In Grace Period            1         35000.0
+   NV     F Late (31-120 days)            1         15000.0
+   NV     G        Charged Off            1         16950.0
+   NV     G            Current            1         17825.0
+   NV     G    In Grace Period            1         30000.0
+   NY     E        Charged Off           24        486350.0
+   NY     E            Current           87       1738750.0
+   NY     E         Fully Paid           30        609100.0
+   NY     E    In Grace Period            3         44450.0
+   NY     E  Late (16-30 days)            3         53400.0
+   NY     E Late (31-120 days)            3         55375.0
+   NY     F        Charged Off           12        265250.0
+   NY     F            Current           32        707125.0
+   NY     F         Fully Paid           21        488000.0
+   NY     F    In Grace Period            1         30750.0
+   NY     F Late (31-120 days)            3         70000.0
+   NY     G        Charged Off            5         83875.0
+   NY     G            Current           15        326975.0
+   NY     G         Fully Paid            7        201075.0
+   NY     G Late (31-120 days)            3         79750.0
+   OH     E        Charged Off           11        208875.0
+   OH     E            Current           37        774525.0
+   OH     E         Fully Paid           11        185625.0
+   OH     E Late (31-120 days)            3         67800.0
+   OH     F        Charged Off            9        198325.0
+   OH     F            Current           12        235475.0
+   OH     F         Fully Paid            7        174325.0
+   OH     F    In Grace Period            1         27050.0
+   OH     F Late (31-120 days)            1         15000.0
+   OH     G            Current            7        210475.0
+   OH     G         Fully Paid            2         70000.0
+   OH     G Late (31-120 days)            1         24000.0
+   OK     E        Charged Off            8        174675.0
+   OK     E            Current           13        283650.0
+   OK     E         Fully Paid            5        111875.0
+   OK     E Late (31-120 days)            2         36150.0
+   OK     F        Charged Off            1         28775.0
+   OK     F            Current            7        143575.0
+   OK     F Late (31-120 days)            1         15350.0
+   OK     G        Charged Off            1         30000.0
+   OK     G            Current            2         53425.0
+   OR     E        Charged Off            2         24175.0
+   OR     E            Current           15        327125.0
+   OR     E         Fully Paid           10        184950.0
+   OR     F        Charged Off            2         21225.0
+   OR     F            Current            7        204050.0
+   OR     F         Fully Paid            3         66125.0
+   OR     F  Late (16-30 days)            1         14350.0
+   OR     G            Current            1         24950.0
+   PA     E        Charged Off           13        291675.0
+   PA     E            Current           26        563025.0
+   PA     E         Fully Paid           13        274725.0
+   PA     E    In Grace Period            1          2900.0
+   PA     E  Late (16-30 days)            1         32000.0
+   PA     E Late (31-120 days)            1         11650.0
+   PA     F        Charged Off            5        106425.0
+   PA     F            Current           14        345125.0
+   PA     F         Fully Paid            4         82800.0
+   PA     F    In Grace Period            1         32500.0
+   PA     F  Late (16-30 days)            1         28000.0
+   PA     G        Charged Off            1         22000.0
+   PA     G            Current            5        129800.0
+   RI     E        Charged Off            4         87025.0
+   RI     E            Current            6        147900.0
+   RI     E         Fully Paid            2         39900.0
+   RI     E Late (31-120 days)            1         35000.0
+   RI     F        Charged Off            2         60000.0
+   RI     F            Current            2         45150.0
+   SC     E        Charged Off            4         64650.0
+   SC     E            Current           13        251350.0
+   SC     E         Fully Paid            8        198125.0
+   SC     E Late (31-120 days)            1          9000.0
+   SC     F        Charged Off            1         28000.0
+   SC     F            Current            7        185750.0
+   SC     F         Fully Paid            1         30800.0
+   SC     G        Charged Off            1         40000.0
+   SC     G            Current            1         10075.0
+   SC     G         Fully Paid            2         27750.0
+   SC     G Late (31-120 days)            1         17100.0
+   SD     E        Charged Off            2         55000.0
+   SD     E            Current            5        121650.0
+   SD     E  Late (16-30 days)            1         10000.0
+   SD     G    In Grace Period            1         14500.0
+   TN     E        Charged Off            5        122625.0
+   TN     E            Current           16        322050.0
+   TN     E         Fully Paid            8        161275.0
+   TN     E    In Grace Period            1         13675.0
+   TN     E Late (31-120 days)            2         51600.0
+   TN     F        Charged Off            1         16200.0
+   TN     F            Current            8        224100.0
+   TN     F         Fully Paid            5        109275.0
+   TN     G        Charged Off            1         35000.0
+   TN     G            Current            3         52100.0
+   TN     G         Fully Paid            1         22100.0
+   TX     E        Charged Off           28        654250.0
+   TX     E            Current           81       1895500.0
+   TX     E         Fully Paid           41        889775.0
+   TX     E    In Grace Period            1         28000.0
+   TX     E Late (31-120 days)            6        125050.0
+   TX     F        Charged Off           11        259125.0
+   TX     F            Current           26        644725.0
+   TX     F         Fully Paid           15        342775.0
+   TX     F    In Grace Period            2         53000.0
+   TX     F Late (31-120 days)            2         75000.0
+   TX     G        Charged Off            6        110725.0
+   TX     G            Current            9        192800.0
+   TX     G            Default            1         22075.0
+   TX     G         Fully Paid           10        267625.0
+   TX     G    In Grace Period            1          7000.0
+   TX     G Late (31-120 days)            1         35000.0
+   UT     E        Charged Off            2         36100.0
+   UT     E            Current            4        110000.0
+   UT     E         Fully Paid            5         68175.0
+   UT     F        Charged Off            1         22000.0
+   UT     F            Current            2         51500.0
+   UT     G            Current            1          8750.0
+   UT     G         Fully Paid            2         40000.0
+   VA     E        Charged Off            9        188175.0
+   VA     E            Current           25        515650.0
+   VA     E         Fully Paid           14        289000.0
+   VA     E    In Grace Period            1         26100.0
+   VA     E Late (31-120 days)            1         30000.0
+   VA     F        Charged Off            5        108075.0
+   VA     F            Current            9        233825.0
+   VA     F         Fully Paid            2         51000.0
+   VA     F Late (31-120 days)            1         21825.0
+   VA     G        Charged Off            3         67100.0
+   VA     G            Current            1         32025.0
+   VA     G         Fully Paid            3         64600.0
+   VA     G Late (31-120 days)            1         17000.0
+   VT     E            Current            1         20000.0
+   VT     F        Charged Off            1         21250.0
+   WA     E        Charged Off            4         96950.0
+   WA     E            Current           20        427275.0
+   WA     E         Fully Paid            6        177425.0
+   WA     E    In Grace Period            1         20000.0
+   WA     E Late (31-120 days)            1         20000.0
+   WA     F        Charged Off            3         64025.0
+   WA     F            Current           10        176225.0
+   WA     F         Fully Paid            2         52500.0
+   WA     F  Late (16-30 days)            1          6825.0
+   WA     G        Charged Off            1         19300.0
+   WA     G            Current            4        107625.0
+   WA     G         Fully Paid            3         92600.0
+   WI     E        Charged Off            3         47975.0
+   WI     E            Current           19        389825.0
+   WI     E         Fully Paid           11        243300.0
+   WI     E Late (31-120 days)            2         17400.0
+   WI     F        Charged Off            3         50050.0
+   WI     F            Current            7        165700.0
+   WI     F         Fully Paid            2         60450.0
+   WI     F Late (31-120 days)            1         31200.0
+   WI     G        Charged Off            1         10825.0
+   WI     G            Current            3         76625.0
+   WI     G         Fully Paid            2         29000.0
+   WV     E            Current            6        108925.0
+   WV     E         Fully Paid            3         33775.0
+   WV     F         Fully Paid            1         24575.0
+   WY     E            Current            2         52000.0
+   WY     F        Charged Off            1          3575.0
+   WY     F            Current            1         18225.0
+   WY     G            Current            2         29450.0
